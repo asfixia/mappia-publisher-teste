@@ -2,31 +2,6 @@
  "title": "mappia-publisher-teste",
  "maps": [
   {
-   "name": "cidades",
-   "title": "Cidades",
-   "kind": "points",
-   "bounds": [
-    -60.02,
-    -23.55,
-    -34.88,
-    -3.1
-   ],
-   "legend": [
-    {
-     "title": "Cidades",
-     "color": [
-      145,
-      82,
-      45
-     ],
-     "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAA5UlEQVQ4je2SvQ4BQRSFz51liy2pRDVxI0KiU3gELTUeTaJF5y1EQ4jIJNuIjihNrBkFkk2Y9dNJfO0958vN3AH+/CZSyqqUsvpOlpKGJeZ6kKYegNwtvdURdRbr9eRjYYm5ng3EuFXwMx5dY8YCQ6V3B42GSypcwiBNvbgMAAQBzYKf9YXpu3pPhbf3ysVld1KCYIA8M5c/2vBbngrDMJxZwtbYx9nZAp6gjVJq+bYQAHRE3YE67qKY9WyBkdL7k/Harl7it6kUizVfmL4B8sB1s5Px2vPVaprUewkzl11H+PMDXAAjWkVdC+wzOwAAAABJRU5ErkJggg=="
-    }
-   ],
-   "more": 0,
-   "about": "",
-   "rights": ""
-  },
-  {
    "name": "estados",
    "title": "Estados",
    "kind": "tiles",
@@ -40,9 +15,9 @@
     {
      "title": "Estados",
      "color": [
-      164,
-      113,
-      88
+      243,
+      166,
+      178
      ]
     }
    ],
@@ -140,6 +115,31 @@
       131,
       186
      ]
+    }
+   ],
+   "more": 0,
+   "about": "",
+   "rights": ""
+  },
+  {
+   "name": "cidades",
+   "title": "Cidades",
+   "kind": "points",
+   "bounds": [
+    -60.02,
+    -23.55,
+    -43.94,
+    -3.1
+   ],
+   "legend": [
+    {
+     "title": "Cidades",
+     "color": [
+      183,
+      72,
+      75
+     ],
+     "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAA+ElEQVQ4je2SP2oCURCHf/N2AxKChalkxTAwiBjYLoVHyCFMbhC8ickJBM+QW4hNQoLIwqJZTGWa/GkevklhhIX4NppO8Ctn5vcxMAMc2E+YOWbmeJtZKmo2RdrlMOwTUP0pzT+cu3qaTIY7C5si7VqpdN+N6pWAVmNLVdxm08WrtZc+qfEJy2HYz8sAICDCTe3s9JjMwJfbKGTmmIBqXrbmiAiARiLS2mnD/7JRmKbpA4D5UvVXz6oiMCZLkuR5ayEAvDt33XuZLmxOalVxl83ePlU7vlzh25w3GhcnZAYOGgGAMSb7Uu08jsejotyfiEjLd4QDe8A32nBMW0rlXYIAAAAASUVORK5CYII="
     }
    ],
    "more": 0,
