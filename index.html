@@ -1,0 +1,22 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mappia-publisher-teste</title>
+<style>html, body, iframe { margin: 0; border: 0; width: 100%; height: 100%; display: block }</style>
+</head>
+<body>
+<iframe id="map" title="mappia-publisher-teste" allow="geolocation; fullscreen; local-network-access" src="https://maps.csr.ufmg.br/calculator/?options=waitmessage&tools=zoomextent"></iframe>
+<script src="https://maps.csr.ufmg.br/mappia_io.js"></script>
+<script>
+  // The map is in query.js, next to this page: change it there. This page only opens it in Mappia.
+  addEventListener("load", function () {
+    var map = MappiaIO("map", true);
+    fetch("query.js", { cache: "no-cache" }).then(function (r) { return r.text(); }).then(function (q) {
+      map.applyQuery(q.replace("{{FOLDER}}", new URL(".", location.href).href) + "\n");
+    });
+  });
+</script>
+</body>
+</html>
