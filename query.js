@@ -106,21 +106,9 @@ ExtjsUtils.QUERY.setQueryGlobalProperties({
   },
 }) && [
   {
-    title: "Estados", name: "estados", visibility: true,
-    descriptionHtml: "<div style=\"display:flex;align-items:center;margin:3px 0\"><span style=\"flex:none;width:18px;height:14px;margin-right:8px;border:1px solid rgba(0,0,0,.25);background:rgb(243,166,178)\"></span><span>Estados</span></div>",
-    paramsButtonConfig: [{ type: "query", pressed: true }],
-    source: "xyz", url: PUBLISHED.folder + "maps/estados.pmtiles", async: true, getURLasync: MappiaFile(PUBLISHED.folder + "maps/estados.pmtiles"),
-  },
-  {
-    title: "Grade", name: "grade", visibility: true,
-    descriptionHtml: "<div style=\"display:flex;align-items:center;margin:3px 0\"><span style=\"flex:none;width:18px;height:14px;margin-right:8px;border:1px solid rgba(0,0,0,.25);background:rgb(215,25,28)\"></span><span>0.000000</span></div><div style=\"display:flex;align-items:center;margin:3px 0\"><span style=\"flex:none;width:18px;height:14px;margin-right:8px;border:1px solid rgba(0,0,0,.25);background:rgb(231,91,58)\"></span><span>1.000000</span></div><div style=\"display:flex;align-items:center;margin:3px 0\"><span style=\"flex:none;width:18px;height:14px;margin-right:8px;border:1px solid rgba(0,0,0,.25);background:rgb(248,157,89)\"></span><span>2.000000</span></div><div style=\"display:flex;align-items:center;margin:3px 0\"><span style=\"flex:none;width:18px;height:14px;margin-right:8px;border:1px solid rgba(0,0,0,.25);background:rgb(253,201,128)\"></span><span>3.000000</span></div><div style=\"display:flex;align-items:center;margin:3px 0\"><span style=\"flex:none;width:18px;height:14px;margin-right:8px;border:1px solid rgba(0,0,0,.25);background:rgb(254,237,170)\"></span><span>4.000000</span></div><div style=\"display:flex;align-items:center;margin:3px 0\"><span style=\"flex:none;width:18px;height:14px;margin-right:8px;border:1px solid rgba(0,0,0,.25);background:rgb(236,247,185)\"></span><span>5.000000</span></div><div style=\"display:flex;align-items:center;margin:3px 0\"><span style=\"flex:none;width:18px;height:14px;margin-right:8px;border:1px solid rgba(0,0,0,.25);background:rgb(199,232,173)\"></span><span>6.000000</span></div><div style=\"display:flex;align-items:center;margin:3px 0\"><span style=\"flex:none;width:18px;height:14px;margin-right:8px;border:1px solid rgba(0,0,0,.25);background:rgb(156,211,166)\"></span><span>7.000000</span></div><div style=\"display:flex;align-items:center;margin:3px 0\"><span style=\"flex:none;width:18px;height:14px;margin-right:8px;border:1px solid rgba(0,0,0,.25);background:rgb(99,171,176)\"></span><span>8.000000</span></div><div style=\"display:flex;align-items:center;margin:3px 0\"><span style=\"flex:none;width:18px;height:14px;margin-right:8px;border:1px solid rgba(0,0,0,.25);background:rgb(43,131,186)\"></span><span>9.000000</span></div>",
-    paramsButtonConfig: [{ type: "query", pressed: false }],
-    source: "xyz", url: PUBLISHED.folder + "maps/grade.pmtiles", async: true, getURLasync: MappiaFile(PUBLISHED.folder + "maps/grade.pmtiles"),
-  },
-  {
     title: "Cidades", name: "cidades", visibility: true,
-    descriptionHtml: "<div style=\"display:flex;align-items:center;margin:3px 0\"><img src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAA+ElEQVQ4je2SP2oCURCHf/N2AxKChalkxTAwiBjYLoVHyCFMbhC8ickJBM+QW4hNQoLIwqJZTGWa/GkevklhhIX4NppO8Ctn5vcxMAMc2E+YOWbmeJtZKmo2RdrlMOwTUP0pzT+cu3qaTIY7C5si7VqpdN+N6pWAVmNLVdxm08WrtZc+qfEJy2HYz8sAICDCTe3s9JjMwJfbKGTmmIBqXrbmiAiARiLS2mnD/7JRmKbpA4D5UvVXz6oiMCZLkuR5ayEAvDt33XuZLmxOalVxl83ePlU7vlzh25w3GhcnZAYOGgGAMSb7Uu08jsejotyfiEjLd4QDe8A32nBMW0rlXYIAAAAASUVORK5CYII=\" width=\"20\" height=\"20\" style=\"margin-right:8px\"><span>Cidades</span></div>",
-    paramsButtonConfig: [{ type: "query", pressed: false }],
+    descriptionHtml: "<div style=\"display:flex;align-items:center;margin:3px 0\"><img src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAA90lEQVQ4je2SvWoCURCFz47LKmiapFqsBi5yMbBdCvEJ8hAmvtkGn8FXMI2kMSQusrCN2AQtLGL8uTsWUVDiXTWd4NfOOR8DM8CVy4SZA2YOTsk6WUOtVa3keSEE/iY+ms2XTx+DQfdsodaq5t8U2826vs05vzGTCsJOf/w1/Xm0SckmLHleuCsDgBw5aNb1XSHvtmy9g0JmDiDwd2VbXCKISFkpVT1rw/9yUJgkSQ/AyKTyZ7Y0AiIaxnH8ebIQAL7N6jns9MerNN2TvbxGk/nCNGy9zLe5r1QeCnm3JSJlAHCJhrOFabxH0VtW7yhKqartCFcugDVqVlFaX3kaoAAAAABJRU5ErkJggg==\" width=\"20\" height=\"20\" style=\"margin-right:8px\"><span>Cidades</span></div>",
+    paramsButtonConfig: [{ type: "query", pressed: true }],
     source: "file", type: "load", url: PUBLISHED.folder + "maps/cidades/points.geojson", clusterDistance: 0,
     defaultStyle: { externalGraphic: PUBLISHED.folder + "maps/cidades/${mappia_icon}.png", graphicWidth: 22, graphicHeight: 22, graphicOpacity: 1, cursor: "pointer" },
     loadData: function (inputs, config) {
@@ -128,5 +116,17 @@ ExtjsUtils.QUERY.setQueryGlobalProperties({
       fetch(config.url).then(function (r) { return r.json(); }).then(function (g) { layer.loadGeojson(g, "EPSG:4326"); });
     },
     onClick: function (feature) { PUBLISHED.table(feature); },
+  },
+  {
+    title: "Estados", name: "estados", visibility: true,
+    descriptionHtml: "<div style=\"display:flex;align-items:center;margin:3px 0\"><span style=\"flex:none;width:18px;height:14px;margin-right:8px;border:1px solid rgba(0,0,0,.25);background:rgb(243,166,178)\"></span><span>Estados</span></div>",
+    paramsButtonConfig: [{ type: "query", pressed: false }],
+    source: "xyz", url: PUBLISHED.folder + "maps/estados.pmtiles", async: true, getURLasync: MappiaFile(PUBLISHED.folder + "maps/estados.pmtiles"),
+  },
+  {
+    title: "Grade", name: "grade", visibility: true,
+    descriptionHtml: "<div style=\"display:flex;align-items:center;margin:3px 0\"><span style=\"flex:none;width:18px;height:14px;margin-right:8px;border:1px solid rgba(0,0,0,.25);background:rgb(215,25,28)\"></span><span>0.000000</span></div><div style=\"display:flex;align-items:center;margin:3px 0\"><span style=\"flex:none;width:18px;height:14px;margin-right:8px;border:1px solid rgba(0,0,0,.25);background:rgb(231,91,58)\"></span><span>1.000000</span></div><div style=\"display:flex;align-items:center;margin:3px 0\"><span style=\"flex:none;width:18px;height:14px;margin-right:8px;border:1px solid rgba(0,0,0,.25);background:rgb(248,157,89)\"></span><span>2.000000</span></div><div style=\"display:flex;align-items:center;margin:3px 0\"><span style=\"flex:none;width:18px;height:14px;margin-right:8px;border:1px solid rgba(0,0,0,.25);background:rgb(253,201,128)\"></span><span>3.000000</span></div><div style=\"display:flex;align-items:center;margin:3px 0\"><span style=\"flex:none;width:18px;height:14px;margin-right:8px;border:1px solid rgba(0,0,0,.25);background:rgb(254,237,170)\"></span><span>4.000000</span></div><div style=\"display:flex;align-items:center;margin:3px 0\"><span style=\"flex:none;width:18px;height:14px;margin-right:8px;border:1px solid rgba(0,0,0,.25);background:rgb(236,247,185)\"></span><span>5.000000</span></div><div style=\"display:flex;align-items:center;margin:3px 0\"><span style=\"flex:none;width:18px;height:14px;margin-right:8px;border:1px solid rgba(0,0,0,.25);background:rgb(199,232,173)\"></span><span>6.000000</span></div><div style=\"display:flex;align-items:center;margin:3px 0\"><span style=\"flex:none;width:18px;height:14px;margin-right:8px;border:1px solid rgba(0,0,0,.25);background:rgb(156,211,166)\"></span><span>7.000000</span></div><div style=\"display:flex;align-items:center;margin:3px 0\"><span style=\"flex:none;width:18px;height:14px;margin-right:8px;border:1px solid rgba(0,0,0,.25);background:rgb(99,171,176)\"></span><span>8.000000</span></div><div style=\"display:flex;align-items:center;margin:3px 0\"><span style=\"flex:none;width:18px;height:14px;margin-right:8px;border:1px solid rgba(0,0,0,.25);background:rgb(43,131,186)\"></span><span>9.000000</span></div>",
+    paramsButtonConfig: [{ type: "query", pressed: false }],
+    source: "xyz", url: PUBLISHED.folder + "maps/grade.pmtiles", async: true, getURLasync: MappiaFile(PUBLISHED.folder + "maps/grade.pmtiles"),
   },
 ]
